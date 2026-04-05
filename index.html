@@ -1,0 +1,442 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Semana Santa en México — Lección | Maru 3C</title>
+<style>
+:root{--bg-main:#f0f2f5;--bg-card:#fff;--bg-card-alt:#eef2f7;--accent-teal:#4ecdc4;--accent-gold:#f5a623;--navy:#0f3460;--navy-dark:#1a1a2e;--navy-mid:#16213e;--text-dark:#111;--border:rgba(0,0,0,0.09);--green-es:#1a7a4a;--literal-color:#b06d10;--orange:#e07b20;--hl-yellow:rgba(255,213,0,0.5);--hl-green:rgba(60,200,90,0.42);--hl-blue:rgba(50,140,255,0.38);--hl-pink:rgba(255,80,150,0.38);--hl-purple:rgba(155,80,255,0.35);}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,'Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif;background:var(--bg-main);color:var(--text-dark);min-height:100vh;padding-bottom:180px;}
+header{background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy-mid) 55%,var(--navy) 100%);padding:36px 24px 30px;text-align:center;box-shadow:0 4px 32px rgba(15,52,96,0.55);position:relative;overflow:hidden;}
+header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 25% 60%,rgba(78,205,196,0.12) 0%,transparent 65%),radial-gradient(ellipse at 80% 20%,rgba(245,166,35,0.10) 0%,transparent 55%);pointer-events:none;}
+.header-badge{display:inline-block;font-size:10px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--accent-teal);background:rgba(78,205,196,0.13);border:1px solid rgba(78,205,196,0.5);border-radius:20px;padding:4px 14px;margin-bottom:12px;}
+header h1{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;font-size:clamp(1.2rem,4vw,1.7rem);font-weight:700;color:#fff;text-shadow:0 2px 20px rgba(78,205,196,0.25);margin-bottom:6px;}
+.header-sub{font-size:0.85rem;color:var(--accent-teal);margin-bottom:4px;}
+.header-es{font-size:0.9rem;font-weight:700;color:var(--accent-gold);}
+.container{max-width:860px;margin:24px auto 0;padding:0 16px 20px;display:flex;flex-direction:column;gap:22px;}
+.card{background:var(--bg-card);border-radius:16px;border:1px solid var(--border);overflow:visible;box-shadow:0 3px 20px rgba(0,0,0,0.07);break-inside:avoid;page-break-inside:avoid;}
+.card-alt{background:var(--bg-card-alt);}
+.card-head{padding:10px 22px 9px;border-bottom:1px solid var(--border);background:linear-gradient(90deg,rgba(15,52,96,0.05) 0%,transparent 100%);}
+.seq{display:inline-block;font-size:10px;font-weight:900;letter-spacing:1px;color:#fff;background:var(--orange);border-radius:20px;padding:2px 12px;}
+.vocab-strip{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:0;border-bottom:2px solid rgba(224,123,32,0.2);background:linear-gradient(180deg,rgba(224,123,32,0.04) 0%,transparent 100%);}
+.vw{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 16px;border-right:1px solid rgba(0,0,0,0.06);gap:4px;text-align:center;min-width:90px;max-width:150px;flex:0 0 auto;}
+.vw:last-child{border-right:none;}
+.lit{font-size:0.57rem;font-weight:500;color:#aaa;text-align:center;line-height:1.4;order:1;margin-bottom:1px;}
+.jpw{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;font-size:0.88rem;font-weight:700;color:var(--orange);text-align:center;line-height:2.0!important;order:2;}
+.enw{font-size:0.83rem;font-weight:700;color:var(--orange);text-align:center;line-height:1.5;order:2;}
+.rom{font-size:0.55rem;color:rgba(37,99,168,0.55);font-style:italic;text-align:center;order:3;margin-top:1px;min-height:1em;}
+ruby{ruby-position:over;}
+rt{font-family:-apple-system,sans-serif;font-size:0.52em;color:#777;font-weight:400;text-align:center;}
+.jpw{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;font-size:0.88rem;font-weight:700;color:var(--orange);line-height:2.6;}
+.sentences{padding:16px 20px 18px;display:flex;flex-direction:column;gap:0;}
+.line-jp{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;font-size:1.05rem;color:var(--text-dark);line-height:2.8;margin-bottom:6px;word-break:break-all;overflow-wrap:anywhere;}
+.line-dialogue{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;font-size:0.95rem;color:#333;line-height:2.8;background:rgba(37,99,168,0.04);border-left:3px solid rgba(37,99,168,0.25);padding:10px 14px;border-radius:4px;margin-bottom:6px;}
+.line-en{font-size:1.05rem;color:var(--text-dark);line-height:1.8;}
+.line-quote{font-size:0.97rem;color:#444;line-height:1.8;background:rgba(37,99,168,0.04);border-left:3px solid rgba(37,99,168,0.25);padding:10px 14px;border-radius:4px;}
+.line-es{font-size:0.87rem;color:var(--green-es);font-style:italic;line-height:1.6;padding:3px 0 3px 10px;border-left:3px solid rgba(26,122,74,0.25);}
+.line-literal{font-size:0.82rem;color:var(--literal-color);line-height:1.7;padding:3px 0 3px 10px;border-left:3px solid rgba(176,109,16,0.25);}
+.sentence-block,.line-group{margin-bottom:24px;}
+.sentence-block:last-child,.line-group:last-child{margin-bottom:0;}
+.cb-layer{display:none;}
+#cb-furigana:checked ~ main rt{visibility:hidden;}
+#cb-romaji:checked ~ main .rom{visibility:hidden;}
+#cb-furigana:checked ~ .controls-bar label[for="cb-furigana"],
+#cb-romaji:checked ~ .controls-bar label[for="cb-romaji"]{background:rgba(0,0,0,0.2)!important;color:rgba(255,255,255,0.4)!important;border-color:rgba(255,255,255,0.1)!important;text-decoration:line-through!important;display:inline-block!important;}
+#cb-vocab:checked ~ main .vocab-strip{visibility:hidden;}
+#cb-es:checked ~ main .line-es{visibility:hidden;}
+#cb-literal:checked ~ main .line-literal{visibility:hidden;}
+/* Chunks toggle - igual que romaji/es/literal */
+#cb-chunks:not(:checked) ~ main span[data-pair-id].chl{background:none!important;text-decoration-color:transparent!important;}
+#cb-chunks:checked ~ .controls-bar label[for="cb-chunks"]{background:rgba(224,123,32,0.15)!important;color:rgb(224,123,32)!important;border-color:rgba(224,123,32,0.4)!important;text-decoration:none!important;}
+#cb-chunks:not(:checked) ~ .controls-bar label[for="cb-chunks"]{background:rgba(0,0,0,0.2)!important;color:rgba(255,255,255,0.4)!important;border-color:rgba(255,255,255,0.1)!important;text-decoration:line-through!important;}
+/* Editar toggle */
+body.edit-active .lbl-editar{background:#c97d10!important;color:#fff!important;border-color:#c97d10!important;}
+body.edit-active .edit-banner{display:block!important;}
+body:not(.edit-active) .edit-banner{display:none!important;}
+
+.hl-palette{display:flex;align-items:center;gap:5px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.14);border-radius:20px;padding:5px 10px;}
+.hl-label{font-size:0.65rem;color:rgba(255,255,255,0.5);font-weight:700;margin-right:1px;white-space:nowrap;}
+.hl-swatch{width:19px;height:19px;border-radius:50%;cursor:pointer;border:2px solid rgba(255,255,255,0.22);transition:transform 0.15s,border-color 0.15s,box-shadow 0.15s;flex-shrink:0;padding:0;-webkit-appearance:none;appearance:none;outline:none;touch-action:manipulation;}
+.hl-swatch:hover{transform:scale(1.22);}
+.hl-swatch.active{border-color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,0.5);transform:scale(1.18);}
+.hl-swatch[data-color='yellow']{background:#ffd500;}
+.hl-swatch[data-color='green']{background:#3dc85a;}
+.hl-swatch[data-color='blue']{background:#338cff;}
+.hl-swatch[data-color='pink']{background:#ff4fa0;}
+.hl-swatch[data-color='purple']{background:#9b50ff;}
+.hl-swatch[data-color='none']{background:rgba(255,255,255,0.12);position:relative;overflow:hidden;}
+.hl-swatch[data-color='none']::after{content:'';position:absolute;inset:1px;background:linear-gradient(135deg,transparent 42%,rgba(255,70,70,0.9) 42%,rgba(255,70,70,0.9) 58%,transparent 58%);border-radius:50%;}
+span.hl-yellow{background:var(--hl-yellow);color:inherit;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+span.hl-green{background:var(--hl-green);color:inherit;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+span.hl-blue{background:var(--hl-blue);color:inherit;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+span.hl-pink{background:var(--hl-pink);color:inherit;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+span.hl-purple{background:var(--hl-purple);color:inherit;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+.controls-bar{position:fixed;bottom:0;left:0;right:0;z-index:100;background:rgba(26,26,46,0.97);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,0.08);padding:10px 12px max(10px,env(safe-area-inset-bottom,10px));display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center;}
+.lbl-toggle{background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.75);border:1px solid rgba(255,255,255,0.18);border-radius:20px;padding:6px 13px;font-size:0.72rem;font-weight:800;cursor:pointer;-webkit-user-select:none;user-select:none;transition:all 0.15s;white-space:nowrap;display:inline-block;touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,255,255,0.15);}
+.ctrl-btn{background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.75);border:1px solid rgba(255,255,255,0.18);border-radius:20px;padding:6px 13px;font-size:0.72rem;font-weight:800;cursor:pointer;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,255,255,0.15);}
+.ctrl-btn-edit{background:rgba(201,125,16,0.25);border-color:#c97d10;color:#f5a623;}
+.ctrl-btn-save{background:rgba(26,138,90,0.25);border-color:#1a8a5a;color:#4ecdc4;}
+.ctrl-divider{width:1px;height:24px;background:rgba(255,255,255,0.12);flex-shrink:0;}
+.edit-banner{display:none;position:fixed;top:0;left:0;right:0;z-index:200;background:linear-gradient(90deg,#c97d10,#e8a020);color:#fff;text-align:center;padding:8px 16px;font-size:0.78rem;font-weight:800;}
+@media(max-width:600px){
+  body{padding-bottom:200px;}
+  .container{padding:0 10px 10px;gap:14px;}
+  .card{border-radius:12px;}
+  .card-head{padding:8px 14px 7px;}
+  .vocab-strip{flex-wrap:wrap;}
+  .vw{min-width:calc(33.33% - 1px);max-width:calc(33.33% - 1px);flex:0 0 calc(33.33% - 1px);padding:8px 4px;}
+  .lit{font-size:0.5rem;}
+  .jpw{font-size:0.8rem;}
+  .enw{font-size:0.78rem;}
+  .rom{font-size:0.48rem;}
+  .sentences{padding:12px 12px 14px;}
+  .line-jp,.line-dialogue{font-size:0.92rem;line-height:2.6;word-break:break-all;overflow-wrap:anywhere;}
+  .line-en,.line-quote{font-size:0.9rem;}
+  .line-es{font-size:0.8rem;}
+  .line-literal{font-size:0.72rem;word-break:break-word;}
+  .controls-bar{padding:7px 8px max(8px,env(safe-area-inset-bottom,8px));gap:4px;}
+  .lbl-toggle,.ctrl-btn{font-size:0.66rem;padding:5px 10px;}
+  .hl-swatch{width:17px;height:17px;}
+  .hl-palette{padding:4px 8px;gap:4px;}
+  .ctrl-divider{height:20px;}
+  header{padding:24px 16px 20px;}
+  header h1{font-size:clamp(1rem,5vw,1.4rem);}
+}
+@media print{.controls-bar,.edit-banner{display:none!important;}body{padding:0!important;background:#fff!important;}.container{padding:0!important;max-width:100%!important;gap:14pt!important;}.card{box-shadow:none!important;border:1pt solid #ddd!important;break-inside:avoid!important;page-break-inside:avoid!important;overflow:visible!important;}.card-alt{background:var(--bg-card-alt)!important;}}
+</style>
+<style>/* Chunk Builder — Maru 3C */
+span[data-pair-id]{
+  text-decoration:underline;
+  text-decoration-color:transparent;
+  text-underline-offset:3px;
+  border-radius:3px;
+  transition:background 0.15s,text-decoration-color 0.15s;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  touch-action:manipulation;
+  user-select:none;
+  -webkit-user-select:none;
+}
+body.chunks-on span[data-pair-id].chl{background:rgba(224,123,32,0.18);text-decoration-color:#e07b20;}</style></head>
+<body class="chunks-on">
+<input type="checkbox" id="cb-furigana" class="cb-layer">
+<input type="checkbox" id="cb-romaji" class="cb-layer">
+<input type="checkbox" id="cb-vocab" class="cb-layer">
+<input type="checkbox" id="cb-es" class="cb-layer">
+<input type="checkbox" id="cb-literal" class="cb-layer">
+<div class="edit-banner" style="display: none;">✏️ MODO EDICIÓN</div>
+<header>
+  <div class="header-badge">Método Maru 3C · Lectura</div>
+  <h1>イースター　メキシコの場合</h1>
+  <div class="header-sub">Cultura · Testimonio personal</div>
+  <div class="header-es">Semana Santa en México</div>
+</header>
+<main class="container" id="main-content">
+
+<!-- §1 -->
+<div class="card"><div class="card-head"><div class="seq">§1</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">Semana Santa, Pascua</div><div class="jpw">イースター</div><div class="rom">iisutaa</div></div>
+  <div class="vw"><div class="lit">México</div><div class="jpw">メキシコ</div><div class="rom">mekishiko</div></div>
+  <div class="vw"><div class="lit">alrededor de abril</div><div class="jpw"><ruby>4月<rt>しがつ</rt></ruby>ごろ</div><div class="rom">shigatsu goro</div></div>
+  <div class="vw"><div class="lit">jóvenes</div><div class="jpw"><ruby>若者<rt>わかもの</rt></ruby>たち</div><div class="rom">wakamono-tachi</div></div>
+  <div class="vw"><div class="lit">retiro espiritual, práctica ascética</div><div class="jpw"><ruby>修行<rt>しゅぎょう</rt></ruby>（リトリート）</div><div class="rom">shugyou (ritoriito)</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><span data-pair-id="p1" class="">メキシコでは</span><ruby></ruby><span data-pair-id="p2" class=""><ruby>4月<rt>しがつ</rt></ruby>ごろ</span>の<span data-pair-id="p3" class="">イースターの<ruby>時期<rt>じき</rt></ruby>に</span>、<span data-pair-id="p4" class="">12<ruby>歳<rt>さい</rt></ruby>から18<ruby>歳<rt>さい</rt></ruby>の<ruby>若者<rt>わかもの</rt></ruby>たちが</span><ruby></ruby><span data-pair-id="p5" class=""><ruby>神様<rt>かみさま</rt></ruby>を<ruby>見<rt>み</rt></ruby>つける</span><span data-pair-id="p6" class="">ための<ruby>修行<rt>しゅぎょう</rt></ruby>（リトリート）</span><span data-pair-id="p7" class="">に<ruby>行<rt>い</rt></ruby>くんだ</span>。</div>
+  <div class="line-es"><span data-pair-id="p1" class="">En México</span>, <span data-pair-id="p3" class="">durante la época de Pascua</span>, <span data-pair-id="p2" class="">alrededor de abril</span>, <span data-pair-id="p4" class="">los jóvenes de entre 12 y 18 años</span> <span data-pair-id="p7" class="">van a</span> <span data-pair-id="p6" class="">un retiro espiritual para</span> <span data-pair-id="p5" class="">encontrar a Dios</span>.</div>
+  <div class="line-literal">México-en, abril-alrededor de Pascua de época-en, 12-años de 18-años de jóvenes-que Dios encontrar para retiro-a van.</div>
+</div></div></div>
+
+<!-- §2 -->
+<div class="card card-alt"><div class="card-head"><div class="seq">§2</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">dos noches, tres días</div><div class="jpw">2<ruby>泊<rt>はく</rt></ruby>3<ruby>日<rt>にち</rt></ruby></div><div class="rom">nihaku mikka</div></div>
+  <div class="vw"><div class="lit">patio, jardín del colegio</div><div class="jpw"><ruby>学校<rt>がっこう</rt></ruby>の<ruby>中庭<rt>なかにわ</rt></ruby></div><div class="rom">gakkou no nakaniwa</div></div>
+  <div class="vw"><div class="lit">Vía Crucis, camino de la cruz</div><div class="jpw"><ruby>十字架<rt>じゅうじか</rt></ruby>の<ruby>道行<rt>みちゆき</rt></ruby></div><div class="rom">juujika no michiyuki</div></div>
+  <div class="vw"><div class="lit">recrear, reproducir</div><div class="jpw"><ruby>再現<rt>さいげん</rt></ruby>する</div><div class="rom">saigen suru</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><span data-pair-id="p8" class="">2<ruby>泊<rt>はく</rt></ruby>3<ruby>日<rt>みっか</rt></ruby>で</span><ruby></ruby><span data-pair-id="p9" class=""><ruby>過<rt>す</rt></ruby>ごす<ruby>学校<rt>がっこう</rt></ruby>の<ruby>中庭<rt>なかにわ</rt></ruby>で</span>「<ruby></ruby><span data-pair-id="p10" class=""><ruby>十字架<rt>じゅうじか</rt></ruby>の<ruby>道行<rt>みちゆき</rt></ruby>」を</span><ruby></ruby><span data-pair-id="p11" class=""><ruby>再現<rt>さいげん</rt></ruby>するんだよね。</span></div>
+  <div class="line-es"><span data-pair-id="p8" class="">Durante esas dos noches y tres días</span>, <span data-pair-id="p11" class="">recrean</span> <span data-pair-id="p10" class="">el "Vía Crucis"</span> <span data-pair-id="p9" class="">en el patio del colegio donde se quedan.</span></div>
+  <div class="line-literal">dos-noches tres-días pasar escuela de patio-en "cruz de camino" recrear-hacen.</div>
+</div></div></div>
+
+<!-- §3 -->
+<div class="card"><div class="card-head"><div class="seq">§3</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">camisa</div><div class="jpw">シャツ</div><div class="rom">shatsu</div></div>
+  <div class="vw"><div class="lit">zapatos</div><div class="jpw"><ruby>靴<rt>くつ</rt></ruby></div><div class="rom">kutsu</div></div>
+  <div class="vw"><div class="lit">calcetines</div><div class="jpw"><ruby>靴下<rt>くつした</rt></ruby></div><div class="rom">kutsushita</div></div>
+  <div class="vw"><div class="lit">quitarse, descalzarse</div><div class="jpw"><ruby>脱<rt>ぬ</rt></ruby>ぐ</div><div class="rom">nugu</div></div>
+  <div class="vw"><div class="lit">doblar, arremangar</div><div class="jpw"><ruby>捲<rt>まく</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げる</div><div class="rom">makuri ageru</div></div>
+  <div class="vw"><div class="lit">dobladillo del pantalón</div><div class="jpw">ズボンの<ruby>裾<rt>すそ</rt></ruby></div><div class="rom">zubon no suso</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><span data-pair-id="p12" class="">その<ruby>時<rt>とき</rt></ruby>は</span><span data-pair-id="p13" class="">シャツも</span><ruby></ruby><span data-pair-id="p14" class=""><ruby>靴<rt>くつ</rt></ruby>も</span><ruby></ruby><span data-pair-id="p15" class=""><ruby>靴下<rt>くつした</rt></ruby>も</span><ruby></ruby><span data-pair-id="p16" class=""><ruby>脱<rt>ぬ</rt></ruby>いで</span>、<span data-pair-id="p17" class="">ズボンの<ruby>裾</ruby></span><ruby><rt>すそ</rt></ruby>を<span data-pair-id="p18" class="">ちょっと</span><ruby></ruby><span data-pair-id="p19" class=""><ruby>捲<rt>まく</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げるんだ</span>。</div>
+  <div class="line-es"><span data-pair-id="p12" class="">En ese momento</span> <span data-pair-id="p16" class="">se quitan</span> <span data-pair-id="p13" class="">la camisa</span>, <span data-pair-id="p14" class="">los zapatos</span> <span data-pair-id="p15" class="">y los calcetines</span>, y <span data-pair-id="p19" class="">se arremanagan</span> <span data-pair-id="p18" class="">un poco</span> <span data-pair-id="p17" class="">el pantalón</span>.</div>
+  <div class="line-literal">ese-momento camisa-también zapatos-también calcetines-también quitarse, pantalón de dobladillo un-poco arremangar.</div>
+</div></div></div>
+
+<!-- §4 -->
+<div class="card card-alt"><div class="card-head"><div class="seq">§4</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">el suelo quema</div><div class="jpw"><ruby>地面<rt>じめん</rt></ruby>が<ruby>焼<rt>や</rt></ruby>ける</div><div class="rom">jimen ga yakeru</div></div>
+  <div class="vw"><div class="lit">tan caliente que</div><div class="jpw">ほど<ruby>熱<rt>あつ</rt></ruby>くても</div><div class="rom">hodo atsukute mo</div></div>
+  <div class="vw"><div class="lit">tal como está, así</div><div class="jpw">そのままの<ruby>姿<rt>すがた</rt></ruby>で</div><div class="rom">sono mama no sugata de</div></div>
+  <div class="vw"><div class="lit">caminar por el patio</div><div class="jpw"><ruby>校庭<rt>こうてい</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>き<ruby>回<rt>まわ</rt></ruby>る</div><div class="rom">niwa wo aruki mawaru</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><ruby></ruby><span data-pair-id="p20" class=""><ruby>地面<rt>じめん</rt></ruby>が</span><ruby></ruby><span data-pair-id="p21" class=""><ruby>焼<rt>や</rt></ruby>けるほど<ruby>熱<rt>あつ</rt></ruby>く</span><span data-pair-id="p22" class="">ても</span>、<span data-pair-id="p23" class="">そのままの<ruby>姿<rt>すがた</rt></ruby>で</span><ruby></ruby><span data-pair-id="p24" class=""><ruby>校庭<rt>こうてい</rt></ruby>を</span><ruby></ruby><span data-pair-id="p25" class=""><ruby>歩<rt>ある</rt></ruby>き<ruby>回<rt>まわ</rt></ruby>るんだよ。</span></div>
+  <div class="line-es"><span data-pair-id="p22" class="">Aunque</span> <span data-pair-id="p20" class="">el suelo</span> <span data-pair-id="p21" class="">esté hirviendo</span>, <span data-pair-id="p25" class="">caminan</span> <span data-pair-id="p24" class="">por el patio</span> t<span data-pair-id="p23" class="">al como están.</span></div>
+  <div class="line-literal">suelo quema-tanto caliente-aunque, tal-como-está patio de escuela caminar-por.</div>
+</div></div></div>
+
+<!-- §5 -->
+<div class="card"><div class="card-head"><div class="seq">§5</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">Jesús</div><div class="jpw">イエス</div><div class="rom">iesu</div></div>
+  <div class="vw"><div class="lit">ser crucificado</div><div class="jpw"><ruby>磔<rt>はりつけ</rt></ruby>にされる</div><div class="rom">harituke ni sareru</div></div>
+  <div class="vw"><div class="lit">sufrimiento que pasó</div><div class="jpw"><ruby>味<rt>あじ</rt></ruby>わった<ruby>苦<rt>くる</rt></ruby>しみ</div><div class="rom">ajiwatta kurushimi</div></div>
+  <div class="vw"><div class="lit">experimentar, vivir en carne propia</div><div class="jpw"><ruby>体験<rt>たいけん</rt></ruby>する</div><div class="rom">taiken suru</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><span data-pair-id="p26" class="">これは</span>、<span data-pair-id="p28" class="">イエスが</span><ruby></ruby><span data-pair-id="p29" class=""><ruby>磔<rt>はりつけ</rt></ruby>にされるまでに</span><ruby></ruby><span data-pair-id="p30" class=""><ruby>味<rt>あじ</rt></ruby>わった</span><ruby></ruby><span data-pair-id="p31" class=""><ruby>苦<rt>くる</rt></ruby>しみを</span>、<ruby></ruby><span data-pair-id="p32" class=""><ruby>自分<rt>じぶん</rt></ruby>たちも</span><ruby></ruby><span data-pair-id="p33" class=""><ruby>体験<rt>たいけん</rt></ruby>する</span><span data-pair-id="p34" class="">ためなんだ</span>。</div>
+  <div class="line-es"><span data-pair-id="p26" class="">Esto es</span> <span data-pair-id="p34" class="">para que</span> <span data-pair-id="p32" class="">ellos también</span> <span data-pair-id="p33" class="">experimenten en carne propia</span> <span data-pair-id="p31" class="">el sufrimiento</span> que <span data-pair-id="p28" class="">Jesús</span> <span data-pair-id="p30" class="">vivió</span> <span data-pair-id="p29" class="">antes de ser crucificado</span>.</div>
+  <div class="line-literal">esto-es, Jesús crucificado hasta sufrió sufrimiento, ellos-también experimentar para-es.</div>
+</div></div></div>
+
+<!-- §6 -->
+<div class="card card-alt"><div class="card-head"><div class="seq">§6</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">derrumbarse, caer</div><div class="jpw"><ruby>崩<rt>くず</rt></ruby>れ<ruby>落<rt>お</rt></ruby>ちる</div><div class="rom">kuzure ochiru</div></div>
+  <div class="vw"><div class="lit">escena, momento</div><div class="jpw"><ruby>場面<rt>ばめん</rt></ruby></div><div class="rom">bamen</div></div>
+  <div class="vw"><div class="lit">recrear, representar</div><div class="jpw"><ruby>再現<rt>さいげん</rt></ruby>する</div><div class="rom">saigen suru</div></div>
+  <div class="vw"><div class="lit">13 veces</div><div class="jpw">13<ruby>回<rt>かい</rt></ruby></div><div class="rom">juusan-kai</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><span data-pair-id="p35" class="">イエスが</span>1<span data-pair-id="p36" class="">3<ruby>回<rt>かい</rt></ruby><ruby>崩<rt>くず</rt></ruby>れ<ruby>落<rt>お</rt></ruby>ちた</span><ruby><span data-pair-id="p37" class="">場面</span><rt>ばめん</rt></ruby>も<ruby></ruby><span data-pair-id="p38" class=""><ruby>再現<rt>さいげん</rt></ruby>するんだ</span>。</div>
+  <div class="line-es">También <span data-pair-id="p38" class="">recrean</span> <span data-pair-id="p37" class="">la escena</span> en la que <span data-pair-id="p35" class="">Jesús</span> <span data-pair-id="p36" class="">cae 13 veces.</span></div>
+  <div class="line-literal">Jesús 13-veces derrumbó escena también recrean.</div>
+</div></div></div>
+
+<!-- §7 -->
+<div class="card"><div class="card-head"><div class="seq">§7</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">boca abajo, postrado</div><div class="jpw"><ruby>うつ伏<rt>ふ</rt></ruby>せに</div><div class="rom">utsubuse ni</div></div>
+  <div class="vw"><div class="lit">suelo caliente</div><div class="jpw"><ruby>熱<rt>あつ</rt></ruby>い<ruby>地面<rt>じめん</rt></ruby></div><div class="rom">atsui jimen</div></div>
+  <div class="vw"><div class="lit">cada vez que cae</div><div class="jpw"><ruby>倒<rt>たお</rt></ruby>れる<ruby>度<rt>たび</rt></ruby>に</div><div class="rom">taoreru tabi ni</div></div>
+  <div class="vw"><div class="lit">rezo del rosario</div><div class="jpw">ロザリオの<ruby>祈<rt>いの</rt></ruby>り</div><div class="rom">rozario no inori</div></div>
+  <div class="vw"><div class="lit">unos minutos</div><div class="jpw"><ruby>数分間<rt>すうふんかん</rt></ruby></div><div class="rom">suufunkan</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><ruby></ruby><span data-pair-id="p39" class=""><ruby>熱<rt>あつ</rt></ruby>い<ruby>地面<rt>じめん</rt></ruby>に</span><ruby></ruby><span data-pair-id="p40" class=""><ruby>うつ伏<rt>　&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ぶ</rt></ruby>せになって</span>、<ruby></ruby><span data-pair-id="p41" class=""><ruby>倒<rt>たお</rt></ruby>れる<ruby>度<rt>たび</rt></ruby>に</span><ruby></ruby><span data-pair-id="p42" class=""><ruby>立<rt>た</rt></ruby>ち<ruby>止<rt>と</rt></ruby>まって</span>、<ruby><span data-pair-id="p43" class="">数分間</span><rt>すうふんかん</rt></ruby><span data-pair-id="p44" class="">ロザリオの<ruby>祈<rt>いの</rt></ruby>りを</span><ruby></ruby><span data-pair-id="p45" class=""><ruby>捧<rt>ささ</rt></ruby>げるんだよね</span>。</div>
+  <div class="line-es"><span data-pair-id="p40" class="">Se acuestan boca abajo</span> <span data-pair-id="p39" class="">en el suelo caliente</span>, <span data-pair-id="p42" class="">se detienen</span> <span data-pair-id="p41" class="">cada vez que caen</span> y <span data-pair-id="p45" class="">rezan</span> <span data-pair-id="p44" class="">el rosario</span> <span data-pair-id="p43" class="">durante varios minutos.</span></div>
+  <div class="line-literal">caliente suelo-en boca-abajo-se-ponen, caer cada-vez-que detenerse, varios-minutos rosario de rezo elevan.</div>
+</div></div></div>
+
+<!-- §8 -->
+<div class="card card-alt"><div class="card-head"><div class="seq">§8</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">castigo</div><div class="jpw"><ruby>罰<rt>ばつ</rt></ruby></div><div class="rom">batsu</div></div>
+  <div class="vw"><div class="lit">sonar, parecer</div><div class="jpw"><ruby>聞<rt>き</rt></ruby>こえる</div><div class="rom">kikoeru</div></div>
+  <div class="vw"><div class="lit">época de rebeldía en la secundaria</div><div class="jpw"><ruby>中学<rt>ちゅうがく</rt></ruby>の<ruby>頃<rt>ごろ</rt></ruby>の<ruby>反抗期<rt>はんこうき</rt></ruby></div><div class="rom">chuugaku no koro no hankōki</div></div>
+  <div class="vw"><div class="lit">en serio, de verdad</div><div class="jpw">ガチで</div><div class="rom">gachi de</div></div>
+  <div class="vw"><div class="lit">fue útil, me sirvió mucho</div><div class="jpw">ためになった</div><div class="rom">tame ni natta</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><ruby></ruby><span data-pair-id="p46" class=""><ruby>罰<rt>ばつ</rt></ruby>みたいに<ruby>聞<rt>き</rt></ruby>こえる</span><span data-pair-id="p47" class="">けど</span>、<ruby></ruby><span data-pair-id="p48" class=""><ruby>中学<rt>ちゅうがく</rt></ruby>の<ruby>頃</ruby></span><ruby><rt>ごろ</rt></ruby>の<ruby></ruby><span data-pair-id="p49" class=""><ruby>反抗期<rt>はんこうき</rt></ruby>だっ</span>た<ruby></ruby><span data-pair-id="p50" class=""><ruby>私<rt>わたし</rt></ruby>には</span>、<span data-pair-id="p51" class="">ガチで</span><span data-pair-id="p52" class="">ためになったんだ</span>。</div>
+  <div class="line-es"><span data-pair-id="p46" class="">Puede sonar como un castigo</span>, <span data-pair-id="p47" class="">pero</span> <span data-pair-id="p50" class="">a mí</span>, que <span data-pair-id="p49" class="">estaba en plena etapa de rebeldía</span> <span data-pair-id="p48" class="">en la secundaria</span>, <span data-pair-id="p52" class="">me sirvió</span> <span data-pair-id="p51" class="">de verdad</span>.</div>
+  <div class="line-literal">castigo-como sonar-aunque, secundaria de época de rebelde era yo-a, en-serio útil-fue.</div>
+</div></div></div>
+
+<!-- §9 -->
+<div class="card"><div class="card-head"><div class="seq">§9</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">después de eso</div><div class="jpw">その<ruby>後<rt>ご</rt></ruby></div><div class="rom">sono go</div></div>
+  <div class="vw"><div class="lit">Cuaresma</div><div class="jpw">レント（<ruby>四旬節<rt>しじゅんせつ</rt></ruby>）</div><div class="rom">rento (shijunsetsu)</div></div>
+  <div class="vw"><div class="lit">ayuno de 40 días</div><div class="jpw">40<ruby>日間<rt>にちかん</rt></ruby>の<ruby>断食<rt>だんじき</rt></ruby></div><div class="rom">yonjuu-nichikan no danjiki</div></div>
+  <div class="vw"><div class="lit">empezar</div><div class="jpw"><ruby>始<rt>はじ</rt></ruby>まる</div><div class="rom">hajimaru</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><span data-pair-id="p53" class="">その<ruby>後<rt>ご</rt></ruby>は</span>、<span data-pair-id="p56" class="">40<ruby>日間<rt>にちかん</rt></ruby>の</span><ruby></ruby><span data-pair-id="p58" class=""><ruby>断食<rt>だんじき</rt></ruby>をする</span>レント（<ruby></ruby><span data-pair-id="p54" class=""><ruby>四旬節<rt>しじゅんせつ</rt></ruby>）が</span><ruby></ruby><span data-pair-id="p55" class=""><ruby>始<rt>はじ</rt></ruby>まるんだ</span>。</div>
+  <div class="line-es"><span data-pair-id="p53" class="">Después de eso</span>, <span data-pair-id="p55" class="">comienza</span> <span data-pair-id="p54" class="">la Cuaresma (Lent)</span>, el período de <span data-pair-id="p58" class="">ayuno</span> <span data-pair-id="p56" class="">de 40 días.</span></div>
+  <div class="line-literal">eso-después, 40-días de ayuno hacer Cuaresma comienza.</div>
+</div></div></div>
+
+<!-- §10 -->
+<div class="card card-alt"><div class="card-head"><div class="seq">§10</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">la mayoría de las personas</div><div class="jpw">ほとんどの<ruby>人<rt>ひと</rt></ruby></div><div class="rom">hotondo no hito</div></div>
+  <div class="vw"><div class="lit">Miércoles de Ceniza</div><div class="jpw"><ruby>灰<rt>はい</rt></ruby>の<ruby>水曜日<rt>すいようび</rt></ruby></div><div class="rom">hai no suiyoubi</div></div>
+  <div class="vw"><div class="lit">misa</div><div class="jpw">ミサ</div><div class="rom">misa</div></div>
+  <div class="vw"><div class="lit">asistir, ir</div><div class="jpw"><ruby>行<rt>い</rt></ruby>く</div><div class="rom">iku</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><span data-pair-id="p59" class="">ほとんどの<ruby>人<rt>ひと</rt></ruby>が</span>「<ruby></ruby><span data-pair-id="p60" class=""><ruby>灰<rt>はい</rt></ruby>の<ruby>水曜日<rt>すいようび</rt></ruby>」に</span><span data-pair-id="p61" class="">ミサ</span><span data-pair-id="p62" class="">に<ruby>行<rt>い</rt></ruby>くよ</span>。</div>
+  <div class="line-es"><span data-pair-id="p59" class="">La mayoría de las personas</span> <span data-pair-id="p62" class="">van a</span> <span data-pair-id="p61" class="">misa</span> <span data-pair-id="p60" class="">el "Miércoles de Ceniza"</span>.</div>
+  <div class="line-literal">mayoría de personas "ceniza de miércoles" misa-a van.</div>
+</div></div></div>
+
+<!-- §11 -->
+<div class="card"><div class="card-head"><div class="seq">§11</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">durante la Cuaresma</div><div class="jpw">レントの<ruby>間<rt>あいだ</rt></ruby></div><div class="rom">rento no aida</div></div>
+  <div class="vw"><div class="lit">saltarse la comida</div><div class="jpw"><ruby>ご飯<rt>はん</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>く</div><div class="rom">gohan wo nuku</div></div>
+  <div class="vw"><div class="lit">no comer carne</div><div class="jpw"><ruby>肉<rt>にく</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない</div><div class="rom">niku wo tabenai</div></div>
+  <div class="vw"><div class="lit">los viernes</div><div class="jpw"><ruby>金曜日<rt>きんようび</rt></ruby>に</div><div class="rom">kin-youbi ni</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><span data-pair-id="p63" class="">レントの<ruby>間<rt>あいだ</rt></ruby>は</span><ruby></ruby><span data-pair-id="p64" class=""><ruby>金曜日<rt>きんようび</rt></ruby>に</span><ruby></ruby><span data-pair-id="p65" class=""><ruby>ご飯<rt>はん</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>いたり</span>、<ruby></ruby><span data-pair-id="p66" class=""><ruby>肉<rt>にく</rt></ruby>を<ruby>食<rt>た</rt></ruby>べなかったり</span>するんだ。</div>
+  <div class="line-es"><span data-pair-id="p63" class="">Durante la Cuaresma</span>, <span data-pair-id="p64" class="">los viernes</span> <span data-pair-id="p65" class="">se salta alguna comida</span> o <span data-pair-id="p66" class="">no se come carne</span>.</div>
+  <div class="line-literal">Cuaresma de durante-es viernes-en comida saltarse o carne no-comer hacen.</div>
+</div></div></div>
+
+<!-- §12 -->
+<div class="card card-alt"><div class="card-head"><div class="seq">§12</div></div>
+<div class="vocab-strip">
+  <div class="vw"><div class="lit">Viernes Santo</div><div class="jpw"><ruby>聖金曜日<rt>せいきんようび</rt></ruby></div><div class="rom">sei-kin-youbi</div></div>
+  <div class="vw"><div class="lit">resucitar</div><div class="jpw"><ruby>復活<rt>ふっかつ</rt></ruby>する</div><div class="rom">fukkatsu suru</div></div>
+  <div class="vw"><div class="lit">celebrar</div><div class="jpw"><ruby>祝<rt>いわ</rt></ruby>う</div><div class="rom">iwau</div></div>
+  <div class="vw"><div class="lit">Domingo de Pascua</div><div class="jpw">イースターの<ruby>日曜日<rt>にちようび</rt></ruby></div><div class="rom">iisutaa no nichiyoubi</div></div>
+  <div class="vw"><div class="lit">continuar hasta</div><div class="jpw">〜まで<ruby>続<rt>つづ</rt></ruby>く</div><div class="rom">〜made tsuzuku</div></div>
+</div>
+<div class="sentences"><div class="line-group sentence-block">
+  <div class="line-jp"><ruby></ruby><span data-pair-id="p68" class=""><ruby>聖<rt>せい</rt></ruby><ruby>金曜日<rt>きんようび</rt></ruby>、</span>そして<span data-pair-id="p69" class="">イエスが<ruby>復活<rt>ふっかつ</rt></ruby>したのを</span><ruby></ruby><span data-pair-id="p70" class=""><ruby>祝<rt>いわ</rt></ruby>う</span><span data-pair-id="p71" class="">イースターの<ruby>日曜日<rt>にちようび</rt></ruby>の</span><span data-pair-id="p72" class="">ミサ</span><span data-pair-id="p73" class="">まで</span><ruby></ruby><span data-pair-id="p74" class=""><ruby>続<rt>つづ</rt></ruby>くんだよ</span>。</div>
+  <div class="line-es">Todo <span data-pair-id="p74" class="">continúa</span> <span data-pair-id="p73" class="">hasta</span> <span data-pair-id="p68" class="">el Viernes Santo</span> y <span data-pair-id="p72" class="">la misa</span> del <span data-pair-id="p71" class="">Domingo de Pascua</span>, que <span data-pair-id="p70" class="">celebra</span> <span data-pair-id="p69" class="">la resurrección de Jesús.</span></div>
+  <div class="line-literal">Viernes-Santo, y Jesús resucitó celebrar Pascua de domingo de misa hasta continúa.</div>
+</div></div></div>
+
+</main>
+<div class="controls-bar">
+  <label class="lbl-toggle" for="cb-furigana">読み</label><label class="lbl-toggle" for="cb-romaji">Roma</label><label class="lbl-toggle" for="cb-vocab">語彙</label><label class="lbl-toggle" for="cb-es">ES</label><label class="lbl-toggle" for="cb-literal">↳lit</label>
+  <div class="ctrl-divider"></div>
+  <div class="hl-palette">
+    <span class="hl-label">🔊</span>
+    <button class="hl-swatch" data-color="yellow" title="Amarillo" onclick="setColor('yellow',this)"></button>
+    <button class="hl-swatch" data-color="green" title="Verde" onclick="setColor('green',this)"></button>
+    <button class="hl-swatch" data-color="blue" title="Azul" onclick="setColor('blue',this)"></button>
+    <button class="hl-swatch" data-color="pink" title="Rosa" onclick="setColor('pink',this)"></button>
+    <button class="hl-swatch" data-color="purple" title="Morado" onclick="setColor('purple',this)"></button>
+    <button class="hl-swatch active" data-color="none" title="Borrar" onclick="setColor('none',this)"></button>
+  </div>
+  <div class="ctrl-divider"></div>
+  <label class="lbl-toggle lbl-editar" onclick="toggleEditar()">✏️ Editar</label>
+  <button class="ctrl-btn ctrl-btn-save" id="btn-guardar">💾 Guardar</button>
+<div class="ctrl-divider"></div><button class="ctrl-btn" id="btn-chunks" onclick="toggleChunks()" style="background:rgba(224,123,32,0.15);border-color:rgba(224,123,32,0.4);color:rgb(224,123,32);">🔗 Chunks ON</button></div>
+<script>
+var ed=false;var activeColor='yellow';
+function setColor(c,el){activeColor=c;document.querySelectorAll('.hl-swatch').forEach(function(s){s.classList.remove('active');});el.classList.add('active');}
+function _gvt(el){var t='';el.childNodes.forEach(function(n){if(n.nodeType===3)t+=n.nodeValue;else if(n.nodeType===1&&n.tagName!=='RT')t+=_gvt(n);});return t;}
+function _getLine(nd){while(nd){if(nd.classList&&(nd.classList.contains('line-jp')||nd.classList.contains('line-es')||nd.classList.contains('line-literal')||nd.classList.contains('line-en')||nd.classList.contains('line-dialogue')||nd.classList.contains('vocab-strip')))return nd;nd=nd.parentNode;}return null;}
+function _applyHL(line,range,cls){
+  function collectLeaves(root,acc){
+    root.childNodes.forEach(function(n){
+      if(n.nodeType===1&&n.tagName==='RT')return;
+      if(n.nodeType===1&&n.tagName==='RUBY'){acc.push(n);return;}
+      if(n.nodeType===3){if(n.nodeValue.length)acc.push(n);return;}
+      collectLeaves(n,acc);
+    });
+  }
+  var leaves=[];collectLeaves(line,leaves);
+  leaves.forEach(function(nd){
+    var nr=document.createRange();
+    try{nr.selectNode(nd);}catch(e){return;}
+    if(range.compareBoundaryPoints(Range.START_TO_END,nr)<=0)return;
+    if(range.compareBoundaryPoints(Range.END_TO_START,nr)>=0)return;
+    if(nd.nodeType===1){
+      if(nd.parentNode&&nd.parentNode.tagName==='SPAN'&&nd.parentNode.className.indexOf('hl-')===0){nd.parentNode.className=cls;return;}
+      var sp=document.createElement('span');sp.className=cls;
+      nd.parentNode.insertBefore(sp,nd);sp.appendChild(nd);return;
+    }
+    var txt=nd;
+    var isInsideHL=txt.parentNode&&txt.parentNode.tagName==='SPAN'&&txt.parentNode.className.indexOf('hl-')===0;
+    if(isInsideHL){txt.parentNode.className=cls;return;}
+    var start=0,end=txt.nodeValue.length;
+    if(range.startContainer===txt)start=range.startOffset;
+    if(range.endContainer===txt)end=range.endOffset;
+    if(start===end)return;
+    if(end<txt.nodeValue.length)txt.splitText(end);
+    if(start>0)txt=txt.splitText(start);
+    var sp=document.createElement('span');sp.className=cls;
+    txt.parentNode.insertBefore(sp,txt);sp.appendChild(txt);
+  });
+}
+function _eraseHL(line,range){Array.from(line.querySelectorAll('span')).filter(function(sp){return sp.className&&sp.className.indexOf('hl-')===0;}).forEach(function(sp){var nr=document.createRange();try{nr.selectNode(sp);}catch(e){return;}if(range.compareBoundaryPoints(Range.END_TO_START,nr)>=0)return;if(range.compareBoundaryPoints(Range.START_TO_END,nr)<=0)return;var p=sp.parentNode;while(sp.firstChild)p.insertBefore(sp.firstChild,sp);p.removeChild(sp);try{p.normalize();}catch(x){}});}
+function _doHL(){var sel=window.getSelection();if(!sel||sel.isCollapsed||!sel.rangeCount)return;var range=sel.getRangeAt(0);var anchor=sel.anchorNode;var node=anchor&&anchor.nodeType===3?anchor.parentNode:anchor;var line=_getLine(node);sel.removeAllRanges();if(!line)return;if(activeColor==='none')_eraseHL(line,range);else _applyHL(line,range,'hl-'+activeColor);}
+document.addEventListener('mouseup',_doHL);
+document.addEventListener('touchend',function(e){
+  var t=e.target;
+  while(t&&t!==document.body){if(t.classList&&t.classList.contains('controls-bar'))return;t=t.parentNode;}
+  setTimeout(function(){
+    var sel=window.getSelection();
+    if(!sel||sel.isCollapsed||!sel.rangeCount)return;
+    var range=sel.getRangeAt(0);
+    if(range.collapsed)return;
+    var anchor=sel.anchorNode;
+    var node=anchor&&anchor.nodeType===3?anchor.parentNode:anchor;
+    var line=_getLine(node);
+    if(!line)return;
+    var savedRange=range.cloneRange();
+    sel.removeAllRanges();
+    if(activeColor==='none')_eraseHL(line,savedRange);
+    else _applyHL(line,savedRange,'hl-'+activeColor);
+  },200);
+});
+function toggleEditar(){
+  var on=document.body.classList.toggle('edit-active');
+  var m=document.getElementById('main-content');
+  if(on){
+    m.querySelectorAll('.vocab-strip,.sentences').forEach(function(e){e.setAttribute('contenteditable','true');});
+  } else {
+    m.querySelectorAll('[contenteditable]').forEach(function(e){e.removeAttribute('contenteditable');});
+  }
+}
+document.addEventListener("DOMContentLoaded",function(){
+  var bg=document.getElementById('btn-guardar');
+  if(bg){
+    bg.addEventListener("touchend",function(e){e.preventDefault();guardarHTML();},{passive:false});
+    bg.addEventListener("click",guardarHTML);
+  }
+});
+function guardarHTML(){var c=document.documentElement.cloneNode(true),o=document.querySelectorAll('.vocab-strip,.sentences'),cl=c.querySelectorAll('.vocab-strip,.sentences');for(var i=0;i<o.length;i++)if(cl[i])cl[i].innerHTML=o[i].innerHTML;var html='<!DOCTYPE html>'+c.outerHTML;var isIOS=/iP(hone|ad|od)/.test(navigator.userAgent);if(isIOS){var w=window.open('','_blank');if(w){w.document.write('<pre style="white-space:pre-wrap;word-break:break-all;font-size:11px">'+html.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</pre>');w.document.title='Copia el contenido y pégalo en un archivo .html';alert('En Safari: toca Compartir → Guardar en Archivos, o copia el texto y guárdalo como .html');}else{alert('Activa las ventanas emergentes en Safari para guardar.');}}else{var b=new Blob([html],{type:'text/html'}),url=URL.createObjectURL(b),a=document.createElement('a');a.href=url;a.download='Maru3C_Semana_Santa_Mexico.html';a.style.display='none';document.body.appendChild(a);a.click();setTimeout(function(){document.body.removeChild(a);URL.revokeObjectURL(url);},300);}}
+</script>
+
+<script>
+var _con=true;
+function toggleChunks(){
+  _con=!_con;
+  document.body.classList.toggle("chunks-on",_con);
+  var b=document.getElementById("btn-chunks");
+  if(b)b.textContent=_con?"\uD83D\uDD17 Chunks ON":"\uD83D\uDD17 Chunks";
+}
+document.getElementById("btn-chunks").addEventListener("touchend",function(e){
+  e.preventDefault();
+  toggleChunks();
+},{passive:false});
+document.addEventListener("mouseover",function(e){
+  if(!_con)return;
+  var s=e.target.closest("span[data-pair-id]");if(!s)return;
+  document.querySelectorAll('span[data-pair-id="'+s.dataset.pairId+'"]').forEach(function(x){x.classList.add("chl");});
+});
+document.addEventListener("mouseout",function(e){
+  if(!_con)return;
+  var s=e.target.closest("span[data-pair-id]");if(!s)return;
+  document.querySelectorAll('span[data-pair-id="'+s.dataset.pairId+'"]').forEach(function(x){x.classList.remove("chl");});
+});
+document.addEventListener("touchend",function(e){
+  if(!_con)return;
+  var s=e.target.closest("span[data-pair-id]");if(!s)return;
+  e.preventDefault();
+  var isHl=s.classList.contains("chl");
+  document.querySelectorAll("span[data-pair-id].chl").forEach(function(x){x.classList.remove("chl");});
+  if(!isHl)document.querySelectorAll('span[data-pair-id="'+s.dataset.pairId+'"]').forEach(function(x){x.classList.add("chl");});
+},{passive:false});
+document.addEventListener("click",function(e){
+  if(!_con)return;
+  var s=e.target.closest("span[data-pair-id]");if(!s)return;
+  var isHl=s.classList.contains("chl");
+  document.querySelectorAll("span[data-pair-id].chl").forEach(function(x){x.classList.remove("chl");});
+  if(!isHl)document.querySelectorAll('span[data-pair-id="'+s.dataset.pairId+'"]').forEach(function(x){x.classList.add("chl");});
+});
+</script></body></html>
